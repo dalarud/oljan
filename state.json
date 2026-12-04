@@ -1,0 +1,179 @@
+{
+  "updated_at": "2026-12-04T22:43:26+00:00",
+  "instrument": "Brent (UKOIL)",
+  "tv_symbol": "TVC:UKOIL",
+  "price": 109.46,
+  "price_source": "twelvedata-scaled(BNO→benchmark)",
+  "price_stale_min": 108,
+  "scale_factor": 1.823774,
+  "rsi": 58,
+  "trend": {
+    "5m": "up",
+    "1h": "down"
+  },
+  "bias": "bullish",
+  "regime": "supply-risk",
+  "supply_corroboration": 4,
+  "levels": {
+    "resistance": [
+      {
+        "label": "nivå",
+        "v": 109.5
+      },
+      {
+        "label": "dagshögsta",
+        "v": 109.63
+      },
+      {
+        "label": "rund",
+        "v": 110.0
+      }
+    ],
+    "support": [
+      {
+        "label": "rund",
+        "v": 109.0
+      },
+      {
+        "label": "nivå",
+        "v": 108.06
+      },
+      {
+        "label": "dagslägsta",
+        "v": 107.48
+      }
+    ],
+    "pivot": 108.95,
+    "pdh": 112.82,
+    "pdl": 110.67
+  },
+  "plan": [
+    "*Regim:* Utbudsrisk (4 källor, VERIFIERA fysisk störning) – köp dippar med trenden.",
+    "• Bas: köp retest 109.00/108.95 → mål 109.50/109.63",
+    "• ↑ ny bekräftad störning + brott 112.82 → 113.00",
+    "• ↓ under 109.00 utan ny störning → fade mot 108.06",
+    "🔁 Din stil: RSI 58 · köp RSI<30 vid stöd 109.00 (med trend)→108.95; korta RSI>70 bara vid 109.63 litet/tajt · fade ALDRIG in i färsk rubrik",
+    "🔀 Vänd tesen: 🔺 bekräftad störning→köp dippar · 🔻 eldupphör→sälj studsar"
+  ],
+  "events": [
+    {
+      "ts": 1796387400,
+      "dir": "bullish",
+      "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
+      "url": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
+      "cat": "geopolitical",
+      "rel": 6.5,
+      "sub": 0.4
+    },
+    {
+      "ts": 1796387400,
+      "dir": "neutral",
+      "title": "Winter Threatens to Sever Iran’s Caspian Lifeline",
+      "url": "https://oilprice.com/Energy/Energy-General/Winter-Threatens-to-Sever-Irans-Caspian-Lifeline.html",
+      "cat": "geopolitical",
+      "rel": 4.5,
+      "sub": 0.4
+    },
+    {
+      "ts": 1796363100,
+      "dir": "bullish",
+      "title": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html",
+      "cat": "opec",
+      "rel": 5.0,
+      "sub": 0.35
+    },
+    {
+      "ts": 1796412713,
+      "dir": "bearish",
+      "title": "WTI Oil sinks as inventory build drowns out Strait of Hormuz risks - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSFdzdy0wRkNaNzYxWTdsY0hOc05zVkNjQkxDZU5yN3cxa0pBaHJjcWN0YWlTVW5UYWZYc3F6VThUZFpKQ3AzMGw2aVhONXVZbUd2a3ROQ1Z1LWtTZHFyQjJVVk13MjhiM1RFMlVINWdOZmdJOTNqVjRxdEEweXpBY0tEdGJXMmNTMmxyUDBpQVA1UWpTd2VFVVYtQW54bUhlTTRWWXBIa2t1TkNpdFRjOFpvNUtURWt0SXdnV1lCRkRYZnJLT0xmdFNHVUhxMXNl?oc=5",
+      "cat": "inventory",
+      "rel": 7.5,
+      "sub": 0.23
+    },
+    {
+      "ts": 1796397120,
+      "dir": "bullish",
+      "title": "Iran Claims Three More Tankers Hit Mines in Hormuz",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
+      "cat": "geopolitical",
+      "rel": 5.5,
+      "sub": 0.28
+    },
+    {
+      "ts": 1796387400,
+      "dir": "bearish",
+      "title": "Macquarie Sees 3 Million Bpd Global Oil Surplus in 2027",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Macquarie-Sees-3-Million-Bpd-Global-Oil-Surplus-in-2027.html",
+      "cat": "inventory",
+      "rel": 3.0,
+      "sub": 0.51
+    },
+    {
+      "ts": 1796414401,
+      "dir": "neutral",
+      "title": "Ukraine Refinery Attacks Leave Russia Facing Record Fuel Bill",
+      "url": "https://www.rigzone.com/news/wire/ukraine_refinery_attacks_leave_russia_facing_record_fuel_bill-04-dec-2026-185246-article/?rss=true",
+      "cat": "geopolitical",
+      "rel": 3.8,
+      "sub": 0.28
+    },
+    {
+      "ts": 1796387400,
+      "dir": "bullish",
+      "title": "Saudi Arabia’s Oil Infrastructure Faces a Growing Houthi Threat",
+      "url": "https://oilprice.com/Energy/Energy-General/Saudi-Arabias-Oil-Infrastructure-Faces-a-Growing-Houthi-Threat.html",
+      "cat": "opec",
+      "rel": 3.8,
+      "sub": 0.28
+    },
+    {
+      "ts": 1796394600,
+      "dir": "bullish",
+      "title": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Targets-Fuel-Supply-to-Russia-in-Meeting-on-Shadow-Fleet-Deterrence.html",
+      "cat": "geopolitical",
+      "rel": 3.5,
+      "sub": 0.28
+    },
+    {
+      "ts": 1796364900,
+      "dir": "bullish",
+      "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions – Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/world/2026/12/04/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions",
+      "cat": "geopolitical",
+      "rel": 2.5,
+      "sub": 0.38
+    },
+    {
+      "ts": 1796364900,
+      "dir": "neutral",
+      "title": "Tighten the screws on Russia shadow fleet , Ed Miliband to tell allies",
+      "url": "https://www.thecomet.net/news/national/26788006.tighten-screws-russias-shadow-fleet-ed-miliband-tell-allies/",
+      "cat": "geopolitical",
+      "rel": 2.0,
+      "sub": 0.46
+    },
+    {
+      "ts": 1796418000,
+      "dir": "neutral",
+      "title": "Earth’s Ores Beat Most Asteroids, a New Space Mining Report Finds",
+      "url": "https://oilprice.com/Metals/Commodities/Earths-Ores-Beat-Most-Asteroids-a-New-Space-Mining-Report-Finds.html",
+      "cat": "supply",
+      "rel": 2.0,
+      "sub": 0.4
+    }
+  ],
+  "pulse": "🧭 *Marknadspuls* – senaste 3h\nBrent (UKOIL) 109.46 · trend up\nNetto-bias: *neutral/blandat 🟡* (bull 0 / bear 0, styrka +0.00)\nFrämsta drivkraft: geopolitical · 2 stories, 2 källor\nStarkast: \"Ukraine Refinery Attacks Leave Russia Facing Record Fuel Bill\" (neutral, rigzone.com)\n_Översikt, ej finansiell rådgivning._",
+  "scorecard": null,
+  "alerts": [],
+  "analog": {
+    "n": 1743,
+    "hit_pct": 53,
+    "median_pct": 0.08,
+    "horizon_h": 1.0,
+    "category": "geopolitical",
+    "direction": "bullish"
+  }
+}
