@@ -1,0 +1,98 @@
+{
+  "updated_at": "2026-12-11T22:45:38+00:00",
+  "instrument": "Brent (UKOIL)",
+  "tv_symbol": "TVC:UKOIL",
+  "price": 101.11,
+  "price_source": "twelvedata-scaled(BNO→benchmark)",
+  "price_stale_min": 110,
+  "scale_factor": 1.823774,
+  "rsi": 47,
+  "trend": {
+    "5m": "sideways",
+    "1h": "down"
+  },
+  "bias": "neutral",
+  "regime": "mixed",
+  "supply_corroboration": 1,
+  "levels": {
+    "resistance": [
+      {
+        "label": "rund",
+        "v": 101.5
+      },
+      {
+        "label": "nivå",
+        "v": 101.84
+      },
+      {
+        "label": "rund",
+        "v": 102.0
+      }
+    ],
+    "support": [
+      {
+        "label": "rund",
+        "v": 101.0
+      },
+      {
+        "label": "nivå",
+        "v": 100.89
+      },
+      {
+        "label": "dagslägsta",
+        "v": 100.03
+      }
+    ],
+    "pivot": 101.0,
+    "pdh": 108.5,
+    "pdl": 106.78
+  },
+  "plan": [
+    "*Regim:* Blandat – låt nivåerna leda, mindre storlek.",
+    "• Bas: range 101.00–101.50 runt 101.00",
+    "• ↑ brott 101.50 m. volym → 101.84",
+    "• ↓ brott 101.00 m. volym → 100.89",
+    "🔁 Din stil: RSI 47 · fade RSI>70@101.50 & RSI<30@101.00 → mitten 101.00 · fade ALDRIG in i färsk rubrik",
+    "🔀 Vänd tesen: 🔺 bekräftad störning→köp dippar · 🔻 eldupphör→sälj studsar"
+  ],
+  "events": [
+    {
+      "ts": 1796943600,
+      "dir": "bearish",
+      "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Five-Oil-Stocks-to-Watch-as-the-2027-Glut-Forecasts-Pile-Up.html",
+      "cat": "inventory",
+      "rel": 8.0,
+      "sub": 0.58
+    },
+    {
+      "ts": 1796947200,
+      "dir": "bullish",
+      "title": "U.S. Gas Pipeline Boom Fuels Billions in New Investment",
+      "url": "https://oilprice.com/Energy/Natural-Gas/US-Gas-Pipeline-Boom-Fuels-Billions-in-New-Investment.html",
+      "cat": "geopolitical",
+      "rel": 3.5,
+      "sub": 0.35
+    },
+    {
+      "ts": 1796950800,
+      "dir": "neutral",
+      "title": "Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Standard-Chartered-Strategic-Stockpiling-Putting-a-Floor-Under-Oil-in-2027.html",
+      "cat": "opec",
+      "rel": 3.5,
+      "sub": 0.28
+    }
+  ],
+  "pulse": "🧭 *Marknadspuls* – senaste 3h\nBrent (UKOIL) 101.11 · trend sideways\n_Lugnt: inga relevanta nyheter i fönstret._",
+  "scorecard": null,
+  "alerts": [],
+  "analog": {
+    "n": 108,
+    "hit_pct": 41,
+    "median_pct": 0.21,
+    "horizon_h": 1.0,
+    "category": "inventory",
+    "direction": "bearish"
+  }
+}
