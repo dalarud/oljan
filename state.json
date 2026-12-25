@@ -1,0 +1,112 @@
+{
+  "updated_at": "2026-12-25T23:27:48+00:00",
+  "instrument": "Brent (UKOIL)",
+  "tv_symbol": "TVC:UKOIL",
+  "price": 107.27,
+  "price_source": "twelvedata-scaled(BNO→benchmark)",
+  "price_stale_min": 1772,
+  "scale_factor": 1.823774,
+  "rsi": 34,
+  "trend": {
+    "5m": "down",
+    "1h": "sideways"
+  },
+  "bias": "neutral",
+  "regime": "mixed",
+  "supply_corroboration": 1,
+  "levels": {
+    "resistance": [
+      {
+        "label": "rund",
+        "v": 107.5
+      },
+      {
+        "label": "nivå",
+        "v": 107.77
+      },
+      {
+        "label": "rund",
+        "v": 108.0
+      }
+    ],
+    "support": [
+      {
+        "label": "PDL",
+        "v": 107.16
+      },
+      {
+        "label": "rund",
+        "v": 107.0
+      }
+    ],
+    "pivot": 107.27,
+    "pdh": 108.07,
+    "pdl": 107.16
+  },
+  "plan": [
+    "*Regim:* Blandat – låt nivåerna leda, mindre storlek.",
+    "• Bas: range 107.16–107.50 runt 107.27",
+    "• ↑ brott 107.50 m. volym → 107.77",
+    "• ↓ brott 107.16 m. volym → 107.00",
+    "🔁 Din stil: RSI 34 · fade RSI>70@107.50 & RSI<30@107.16 → mitten 107.27 · fade ALDRIG in i färsk rubrik",
+    "🔀 Vänd tesen: 🔺 bekräftad störning→köp dippar · 🔻 eldupphör→sälj studsar"
+  ],
+  "events": [
+    {
+      "ts": 1798200000,
+      "dir": "bearish",
+      "title": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
+      "url": "http://www.irishsun.com/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
+      "cat": "geopolitical",
+      "rel": 2.5,
+      "sub": 0.42
+    },
+    {
+      "ts": 1798228800,
+      "dir": "bullish",
+      "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+      "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+      "cat": "supply",
+      "rel": 2.0,
+      "sub": 0.28
+    },
+    {
+      "ts": 1798196400,
+      "dir": "neutral",
+      "title": "NNPC Starts Up First Pipeline to Carry Gas to Abuja",
+      "url": "https://www.rigzone.com/news/nnpc_starts_up_first_pipeline_to_carry_gas_to_abuja-25-dec-2026-185376-article/?rss=true",
+      "cat": "geopolitical",
+      "rel": 2.0,
+      "sub": 0.28
+    },
+    {
+      "ts": 1798200000,
+      "dir": "neutral",
+      "title": "US and Israel shift to covert tactics against Iran as Senate summons Hegseth",
+      "url": "https://www.bankingnews.gr/diethni/articles/919183/us-and-israel-shift-to-covert-tactics-against-iran-as-senate-summons-hegseth%20title=",
+      "cat": "geopolitical",
+      "rel": 2.5,
+      "sub": 0.16
+    },
+    {
+      "ts": 1798200000,
+      "dir": "neutral",
+      "title": "Trump warns Iran :  If they dont behave , they wont be around very long  | JNS",
+      "url": "https://www.clevelandjewishnews.com/jns/trump-warns-iran-if-they-don-t-behave-they-won-t-be-around-very-long/article_dbb4f35b-17f7-5407-8850-d2489955d545.html",
+      "cat": "geopolitical",
+      "rel": 2.5,
+      "sub": 0.16
+    }
+  ],
+  "pulse": "🧭 *Marknadspuls* – senaste 3h\nBrent (UKOIL) 107.27 · trend down\n_Lugnt: inga relevanta nyheter i fönstret._",
+  "scorecard": null,
+  "alerts": [],
+  "analog": {
+    "n": 146,
+    "hit_pct": 42,
+    "median_pct": 0.33,
+    "horizon_h": 1.0,
+    "category": "geopolitical",
+    "direction": "bearish"
+  }
+}
