@@ -1,0 +1,63 @@
+{
+  "updated_at": "2027-01-02T02:11:38+00:00",
+  "instrument": "Brent (UKOIL)",
+  "tv_symbol": "TVC:UKOIL",
+  "price": 110.28,
+  "price_source": "twelvedata-scaled(BNO→benchmark)",
+  "price_stale_min": 1756,
+  "scale_factor": 1.823774,
+  "rsi": 52,
+  "trend": {
+    "5m": "sideways",
+    "1h": "up"
+  },
+  "bias": "neutral",
+  "regime": "mixed",
+  "supply_corroboration": 0,
+  "levels": {
+    "resistance": [
+      {
+        "label": "nivå",
+        "v": 110.33
+      },
+      {
+        "label": "rund",
+        "v": 110.5
+      },
+      {
+        "label": "rund",
+        "v": 111.0
+      }
+    ],
+    "support": [
+      {
+        "label": "nivå",
+        "v": 110.1
+      },
+      {
+        "label": "nivå",
+        "v": 109.54
+      },
+      {
+        "label": "PDL",
+        "v": 109.1
+      }
+    ],
+    "pivot": 110.28,
+    "pdh": 110.6,
+    "pdl": 109.1
+  },
+  "plan": [
+    "*Regim:* Blandat – låt nivåerna leda, mindre storlek.",
+    "• Bas: range 110.10–110.33 runt 110.28",
+    "• ↑ brott 110.33 m. volym → 110.50",
+    "• ↓ brott 110.10 m. volym → 109.54",
+    "🔁 Din stil: RSI 52 · fade RSI>70@110.33 & RSI<30@110.10 → mitten 110.28 · fade ALDRIG in i färsk rubrik",
+    "🔀 Vänd tesen: 🔺 bekräftad störning→köp dippar · 🔻 eldupphör→sälj studsar"
+  ],
+  "events": [],
+  "pulse": "🧭 *Marknadspuls* – senaste 3h\nBrent (UKOIL) 110.28 · trend sideways\n_Lugnt: inga relevanta nyheter i fönstret._",
+  "scorecard": null,
+  "alerts": [],
+  "analog": null
+}
